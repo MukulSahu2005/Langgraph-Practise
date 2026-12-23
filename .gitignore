@@ -17,3 +17,8 @@ venv/
 # OS
 .DS_Store
 Thumbs.db
+.env
+*.db
+*.db-*
+vector_stores/
+.streamlit/secrets.toml

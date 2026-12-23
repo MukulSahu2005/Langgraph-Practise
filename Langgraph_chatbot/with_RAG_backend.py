@@ -330,12 +330,12 @@ async def get_stock_price(symbol: str) -> dict:
 # 2. RAG TOOLS 
 
 @tool
-async def rag_tool(query: str) -> dict:
+async def rag_tool(query: str, config: RunnableConfig) -> dict:
     """
     Retrieve relevant information from the uploaded PDF for this chat thread.
     """
     # thread_id = _ACTIVE_THREAD_ID.get()
-
+    thread_id = config["configurable"]["thread_id"]
     retriever = _get_retriever(_ACTIVE_THREAD_ID)
     if retriever is None:
         return {
