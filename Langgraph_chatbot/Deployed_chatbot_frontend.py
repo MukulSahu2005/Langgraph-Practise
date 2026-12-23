@@ -197,8 +197,8 @@ for tid in st.session_state["chat_threads"]:
 # ====================================================================
 # SIDEBAR UI 
 # ====================================================================
-
-st.sidebar.title("ChatBot with RAG  \n -by Mukul")
+st.sidebar.title("DocAgent")
+st.sidebar.caption("Agentic RAG Assistant by Mukul")
 
 if st.sidebar.button("New chat", use_container_width=True):
   new_chat()
@@ -267,7 +267,8 @@ else:
 # ====================================================================
 # ====================================================================
 # MAIN LAYOUT
-st.title("Multi Utility Chatbot")
+st.title("Agentic AI Assistant")
+
 
 # ====================================================================
 # 1. RENDER CHAT HISTORY
